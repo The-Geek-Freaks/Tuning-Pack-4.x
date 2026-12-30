@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **[TGF Tuning Pack 5.0 herunterladen](https://github.com/The-Geek-Freaks/TheGeekFreaks-TuningPack-5.0/releases/tag/v5.0)** · Windows 10/11, Linux und macOS
+>
+> Diese Seite dokumentiert die frühere Version 4.x. [Zum aktuellen Repository](https://github.com/The-Geek-Freaks/TheGeekFreaks-TuningPack-5.0)
+
 # The Geek Freaks Tuning Pack 4.2
 
 ![GitLab](https://git.minerswin.de/thegeekfreaks1/tuningpack/TGF-Tuning-Pack-4.x/)
